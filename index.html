@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TCL — потребительская электроника, дисплеи и бытовая техника. Категории продукции и новости.">
+  <title>TCL — Inspire Greatness</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="top-strip" aria-hidden="true"></div>
+    <div class="container header-row">
+      <a class="brand" href="https://www.tcl.com/">
+        <img src="assets/tcl.svg" alt="TCL" width="165" height="52">
+      </a>
+      <nav class="menu" aria-label="Навигация по странице">
+        <a href="#about">О компании</a>
+        <a href="#products">Категории продукции</a>
+        <a href="#publish">Все публикации</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="banner" aria-label="Баннеры TCL">
+      <div class="banner-viewport" id="banner-viewport">
+          <a class="banner-slide" data-link="banner-01" data-current="">
+            <img src="assets/banner-01.jpg" alt="Бренд №1 в мире: телевизоры TCL" fetchpriority="high">
+          </a>
+          <a class="banner-slide" data-link="banner-02" hidden>
+            <img src="assets/banner-02.jpg" alt="Планшет TCL TAB A1 Plus NXTPAPER">
+          </a>
+          <a class="banner-slide" data-link="banner-03" hidden>
+            <img src="assets/banner-03.jpg" alt="Телевизор TCL SQD-Mini LED">
+          </a>
+          <a class="banner-slide banner-slide--framed" data-link="banner-04" hidden>
+            <img src="assets/banner-04.jpg" alt="TCL — время волшебной выгоды">
+          </a>
+          <a class="banner-slide" data-link="banner-05" hidden>
+            <img src="assets/banner-05.jpg" alt="Стиральная пара TCL P682">
+          </a>
+      </div>
+      <div class="container banner-indicators" role="group" aria-label="Выбор баннера">
+        <button type="button" class="banner-indicator" aria-label="Баннер 1 из 5" aria-current="true"></button>
+        <button type="button" class="banner-indicator" aria-label="Баннер 2 из 5"></button>
+        <button type="button" class="banner-indicator" aria-label="Баннер 3 из 5"></button>
+        <button type="button" class="banner-indicator" aria-label="Баннер 4 из 5"></button>
+        <button type="button" class="banner-indicator" aria-label="Баннер 5 из 5"></button>
+      </div>
+    </section>
+
+    <section class="container about" id="about" aria-labelledby="about-title">
+      <div class="about-intro">
+        <h1 id="about-title">О компании</h1>
+        <p class="about-lead">TCL — один из ведущих мировых производителей потребительской электроники, дисплеев и бытовой техники.</p>
+        <p class="slogan">TCL — Inspire Greatness.</p>
+      </div>
+      <div class="about-copy">
+        <p>Собственные разработки и экспертиза в производстве дисплейных панелей позволяют TCL создавать инновационные продукты на основе технологий SQD-Mini LED, QD-Mini LED, QLED, OLED+ и NXTPAPER.</p>
+        <p>TCL развивает экосистему устройств для развлечений, работы, творчества и комфортной жизни: от телевизоров, игровых мониторов, смартфонов, планшетов и аудиосистем до бытовой и климатической техники.</p>
+      </div>
+      <div class="about-copy">
+        <p>Мы делаем передовые технологии доступнее, открывая новые возможности для каждого пользователя.</p>
+        <p>Для нас важно, чтобы вы могли наслаждаться каждым моментом: будь то вечер с семьей за просмотром фильма, погружение в любимую игру, встреча с друзьями или время для себя.</p>
+      </div>
+    </section>
+
+    <section class="container social" aria-labelledby="social-title">
+      <h2 id="social-title">TCL в социальных сетях</h2>
+      <div class="social-links">
+        <a class="pill social-link" href="https://vk.com/public203720628">
+          <img src="assets/vk.svg" alt="" width="34" height="34">ВКонтакте
+        </a>
+        <a class="pill social-link" href="https://t.me/tcl_russia_official">
+          <img src="assets/telegram.svg" alt="" width="34" height="34">Telegram
+        </a>
+        <a class="pill social-link" href="https://dzen.ru/tcl_russia">
+          <img src="assets/dzen.png" alt="" width="34" height="34">Дзен
+        </a>
+      </div>
+    </section>
+
+    <section class="products rail-section" id="products" aria-labelledby="products-title">
+      <div class="container section-head">
+        <h2 id="products-title">Категории продукции</h2>
+          <div class="rail-controls">
+            <button type="button" class="rail-arrow rail-arrow--prev" data-scroll="-1" aria-controls="product-list" aria-label="Предыдущие товары" aria-disabled="true"></button>
+            <button type="button" class="rail-arrow rail-arrow--next" data-scroll="1" aria-controls="product-list" aria-label="Следующие товары"></button>
+          </div>
+      </div>
+      <div class="rail product-list" id="product-list">
+          <article class="product">
+            <img class="product-photo" src="assets/tv-163x11l.jpg" alt="163X11L" loading="lazy">
+            <a class="pill category-link" data-link="product-163x11l" aria-disabled="true">
+              Перейти в раздел
+              <span class="category-icon" aria-hidden="true"></span>
+            </a>
+            <p class="product-model">163X11L</p>
+            <h3 class="product-name">Телевизоры</h3>
+            <div class="product-copy" id="product-copy-163x11l">
+              <p class="product-summary">Телевизоры TCL объединяют современные технологии изображения, качественный звук и интеллектуальные функции для домашних развлечений.</p>
+              <div class="product-details" hidden>
+                <p>Телевизоры TCL объединяют современные технологии изображения, качественный звук и интеллектуальные функции для домашних развлечений. Широкий выбор диагоналей и технологий экранов, включая QD-Mini LED и QLED, позволяет подобрать телевизор под индивидуальные предпочтения.</p>
+                <p>Высокая детализация изображения, насыщенные цвета, плавность движения и удобные функции Smart TV открывают новые возможности для просмотра фильмов, спортивных трансляций и видеоигр.</p>
+              </div>
+            </div>
+            <button type="button" class="details-toggle" aria-expanded="false" aria-controls="product-copy-163x11l">
+              <span>Подробнее</span><span class="details-chevron" aria-hidden="true"></span>
+            </button>
+          </article>
+          <article class="product">
+            <img class="product-photo" src="assets/tv-x11l.jpg" alt="X11L" loading="lazy">
+            <a class="pill category-link" data-link="product-x11l" aria-disabled="true">
+              Перейти в раздел
+              <span class="category-icon" aria-hidden="true"></span>
+            </a>
+            <p class="product-model">X11L</p>
+            <h3 class="product-name">Телевизоры<br>SQD-Mini LED</h3>
+            <div class="product-copy" id="product-copy-x11l">
+              <p class="product-summary">Телевизоры TCL с технологией SQD-Mini LED открывают новые возможности в передаче цвета, яркости и контрастности.</p>
+              <div class="product-details" hidden>
+                <p>Телевизоры TCL с технологией SQD-Mini LED открывают новые возможности в передаче цвета, яркости и контрастности. Сочетание усовершенствованной технологии квантовых точек, фильтра UltraColor и высокоточного управления подсветкой позволяет раскрывать мельчайшие детали изображения и сохранять насыщенность цветов.</p>
+                <p>Глубокий черный цвет, высокая пиковая яркость и широкий цветовой охват создают эффект погружения в происходящее на экране. Передовые технологии обработки изображения и качественный звук дополняют впечатления от просмотра фильмов, сериалов и игр.</p>
+              </div>
+            </div>
+            <button type="button" class="details-toggle" aria-expanded="false" aria-controls="product-copy-x11l">
+              <span>Подробнее</span><span class="details-chevron" aria-hidden="true"></span>
+            </button>
+          </article>
+          <article class="product">
+            <img class="product-photo" src="assets/tv-a400-pro.jpg" alt="A400 Pro" loading="lazy">
+            <a class="pill category-link" data-link="product-a400-pro" aria-disabled="true">
+              Перейти в раздел
+              <span class="category-icon" aria-hidden="true"></span>
+            </a>
+            <p class="product-model">A400 Pro</p>
+            <h3 class="product-name">Дизайнерские телевизоры</h3>
+            <div class="product-copy" id="product-copy-a400-pro">
+              <p class="product-summary">Дизайнерские телевизоры TCL объединяют современные технологии изображения и эстетику интерьерных решений.</p>
+              <div class="product-details" hidden>
+                <p>Дизайнерские телевизоры TCL объединяют современные технологии изображения и эстетику интерьерных решений. Тонкий корпус, лаконичный дизайн и возможность отображения произведений искусства позволяют телевизору стать гармоничной частью жилого пространства.</p>
+                <p>Наслаждайтесь любимыми фильмами и сериалами, а когда телевизор не используется для просмотра контента, превращайте его экран в цифровую картинную галерею. TCL помогает по-новому взглянуть на роль телевизора в современном доме.</p>
+              </div>
+            </div>
+            <button type="button" class="details-toggle" aria-expanded="false" aria-controls="product-copy-a400-pro">
+              <span>Подробнее</span><span class="details-chevron" aria-hidden="true"></span>
+            </button>
+          </article>
+          <article class="product">
+            <img class="product-photo" src="assets/monitor-32x3b.png" alt="32X3B" loading="lazy">
+            <a class="pill category-link" data-link="product-32x3b" aria-disabled="true">
+              Перейти в раздел
+              <span class="category-icon" aria-hidden="true"></span>
+            </a>
+            <p class="product-model">32X3B</p>
+            <h3 class="product-name">Мониторы</h3>
+            <div class="product-copy" id="product-copy-32x3b">
+              <p class="product-summary">Игровые мониторы TCL созданы для тех, кто ценит скорость, точность и высокое качество изображения. Современные технологии QD-Mini LED, QLED и OLED...</p>
+              <div class="product-details" hidden>
+                <p>Игровые мониторы TCL созданы для тех, кто ценит скорость, точность и высокое качество изображения. Современные технологии QD-Mini LED, QLED и OLED, высокая частота обновления и быстрое время отклика помогают раскрыть потенциал современных игр.</p>
+                <p>Широкий ассортимент мониторов позволяет подобрать решение для самых разных сценариев: от комфортной повседневной игры до динамичных соревнований и максимального погружения в виртуальные миры. Продуманная эргономика и функциональность обеспечивают комфорт как во время игры, так и при работе.</p>
+              </div>
+            </div>
+            <button type="button" class="details-toggle" aria-expanded="false" aria-controls="product-copy-32x3b">
+              <span>Подробнее</span><span class="details-chevron" aria-hidden="true"></span>
+            </button>
+          </article>
+          <article class="product">
+            <img class="product-photo" src="assets/audio-a65k.png" alt="A65K" loading="lazy">
+            <a class="pill category-link" data-link="product-a65k" aria-disabled="true">
+              Перейти в раздел
+              <span class="category-icon" aria-hidden="true"></span>
+            </a>
+            <p class="product-model">A65K</p>
+            <h3 class="product-name">Аудиорешения</h3>
+            <div class="product-copy" id="product-copy-a65k">
+              <p class="product-summary">Аудиорешения TCL помогают по-новому раскрыть звучание любимой музыки, фильмов и игр. Саундбары с поддержкой современных технологий объемного звука...</p>
+              <div class="product-details" hidden>
+                <p>Аудиорешения TCL помогают по-новому раскрыть звучание любимой музыки, фильмов и игр. Саундбары с поддержкой современных технологий объемного звука создают эффект присутствия, передавая атмосферу происходящего на экране, глубину басов и детали звуковой сцены.</p>
+                <p>Портативные колонки TCL позволяют наслаждаться музыкой дома и за его пределами. Продуманный дизайн, удобное управление и широкие возможности подключения делают аудиоустройства TCL естественной частью повседневной жизни</p>
+              </div>
+            </div>
+            <button type="button" class="details-toggle" aria-expanded="false" aria-controls="product-copy-a65k">
+              <span>Подробнее</span><span class="details-chevron" aria-hidden="true"></span>
+            </button>
+          </article>
+          <article class="product">
+            <img class="product-photo" src="assets/tablet-tab-a1-plus.png" alt="TCL TAB A1 Plus NXTPAPER" loading="lazy">
+            <a class="pill category-link" data-link="product-tab-a1-plus" aria-disabled="true">
+              Перейти в раздел
+              <span class="category-icon" aria-hidden="true"></span>
+            </a>
+            <p class="product-model">TCL TAB A1 Plus NXTPAPER</p>
+            <h3 class="product-name">Планшеты</h3>
+            <div class="product-copy" id="product-copy-tab-a1-plus">
+              <p class="product-summary">Планшеты TCL открывают широкие возможности для работы, учебы, творчества и развлечений. Фирменная технология NXTPAPER обеспечивает комфортное для глаз...</p>
+              <div class="product-details" hidden>
+                <p>Планшеты TCL открывают широкие возможности для работы, учебы, творчества и развлечений. Фирменная технология NXTPAPER обеспечивает комфортное для глаз восприятие контента благодаря снижению бликов, уменьшению воздействия синего света и эффекту изображения на настоящей бумаге.</p>
+                <p>Большие экраны высокого разрешения, высокая производительность и функции на основе искусственного интеллекта делают планшеты TCL удобными для чтения, просмотра фильмов, работы с документами и рисования. А поддержка стилуса расширяет возможности устройств, позволяя легко переключаться между повседневными и творческими задачами.</p>
+              </div>
+            </div>
+            <button type="button" class="details-toggle" aria-expanded="false" aria-controls="product-copy-tab-a1-plus">
+              <span>Подробнее</span><span class="details-chevron" aria-hidden="true"></span>
+            </button>
+          </article>
+          <article class="product">
+            <img class="product-photo" src="assets/fridge-rcd-538adgg.png" alt="RCD-538ADGG" loading="lazy">
+            <a class="pill category-link" data-link="product-rcd-538adgg" aria-disabled="true">
+              Перейти в раздел
+              <span class="category-icon" aria-hidden="true"></span>
+            </a>
+            <p class="product-model">RCD-538ADGG</p>
+            <h3 class="product-name">Холодильники</h3>
+            <div class="product-copy" id="product-copy-rcd-538adgg">
+              <p class="product-summary">Холодильники TCL сочетают технологии сохранения свежести, вместительность и продуманную организацию пространства. Технология молекулярной свежести...</p>
+              <div class="product-details" hidden>
+                <p>Холодильники TCL сочетают технологии сохранения свежести, вместительность и продуманную организацию пространства. Технология молекулярной свежести TwinMag Prime Fresh помогает сохранять вкус и текстуру продуктов, а независимое охлаждение камер создает подходящие условия для свежих покупок и замороженных запасов.</p>
+                <p>Удобные полки и отдельные зоны хранения помогают поддерживать порядок. Лаконичный дизайн и концепция Free Built-In позволяют гармонично вписать холодильник в современную кухню.</p>
+              </div>
+            </div>
+            <button type="button" class="details-toggle" aria-expanded="false" aria-controls="product-copy-rcd-538adgg">
+              <span>Подробнее</span><span class="details-chevron" aria-hidden="true"></span>
+            </button>
+          </article>
+          <article class="product">
+            <img class="product-photo" src="assets/laundry-p682.png" alt="P682" loading="lazy">
+            <a class="pill category-link" data-link="product-p682" aria-disabled="true">
+              Перейти в раздел
+              <span class="category-icon" aria-hidden="true"></span>
+            </a>
+            <p class="product-model">P682</p>
+            <h3 class="product-name">Стиральные и сушильные машины</h3>
+            <div class="product-copy" id="product-copy-p682">
+              <p class="product-summary">Стиральные и сушильные машины TCL сочетают интеллектуальные технологии, высокую эффективность...</p>
+              <div class="product-details" hidden>
+                <p>Стиральные и сушильные машины TCL сочетают интеллектуальные технологии, высокую эффективность и бережный уход за вещами. Автоматические программы стирки адаптируют параметры работы под тип ткани и степень загрязнения, а современные инверторные моторы обеспечивают тихую и эффективную работу.</p>
+                <p>Сушильные машины с технологией теплового насоса помогают бережно сушить одежду при невысоких температурах, сохраняя качество тканей и сокращая расход электроэнергии.</p>
+                <p>TCL превращает ежедневный уход за одеждой в простой, комфортный и эффективный процесс, соответствующий требованиям современного дома.</p>
+              </div>
+            </div>
+            <button type="button" class="details-toggle" aria-expanded="false" aria-controls="product-copy-p682">
+              <span>Подробнее</span><span class="details-chevron" aria-hidden="true"></span>
+            </button>
+          </article>
+          <article class="product">
+            <img class="product-photo" src="assets/ac-freshin.png" alt="FreshIN" loading="lazy">
+            <a class="pill category-link" data-link="product-freshin" aria-disabled="true">
+              Перейти в раздел
+              <span class="category-icon" aria-hidden="true"></span>
+            </a>
+            <p class="product-model">FreshIN</p>
+            <h3 class="product-name">Кондиционеры</h3>
+            <div class="product-copy" id="product-copy-freshin">
+              <p class="product-summary">Кондиционеры TCL создают комфортный микроклимат в доме в любое время года. Современные инверторные технологии, интеллектуальное управление...</p>
+              <div class="product-details" hidden>
+                <p>Кондиционеры TCL создают комфортный микроклимат в доме в любое время года. Современные инверторные технологии, интеллектуальное управление температурой и продуманное распределение воздушных потоков обеспечивают эффективное охлаждение и обогрев.</p>
+                <p>Кондиционеры с притоком свежего воздуха помогают поддерживать комфортную атмосферу в помещении, а интеллектуальные функции управления позволяют легко настраивать работу устройства в соответствии с индивидуальными предпочтениями.</p>
+              </div>
+            </div>
+            <button type="button" class="details-toggle" aria-expanded="false" aria-controls="product-copy-freshin">
+              <span>Подробнее</span><span class="details-chevron" aria-hidden="true"></span>
+            </button>
+          </article>
+      </div>
+    </section>
+
+    <section class="publish rail-section" id="publish" aria-labelledby="publish-title">
+      <div class="container section-head">
+        <h2 id="publish-title">Все публикации</h2>
+          <div class="rail-controls">
+            <button type="button" class="rail-arrow rail-arrow--prev" data-scroll="-1" aria-controls="news-list" aria-label="Предыдущие публикации" aria-disabled="true"></button>
+            <button type="button" class="rail-arrow rail-arrow--next" data-scroll="1" aria-controls="news-list" aria-label="Следующие публикации"></button>
+          </div>
+      </div>
+      <div class="rail news-list" id="news-list">
+        <article class="news">
+          <time datetime="2026-03-18">18 марта 2026</time>
+          <h3><a data-link="news-max163m-pro">TCL Max163M Pro стал лучшим телевизором компании для домашних кинотеатров</a></h3>
+        </article>
+        <article class="news">
+          <time datetime="2026-03-06">6 марта 2026</time>
+          <h3><a data-link="news-monitors">TCL показала ультратонкий монитор в духе iMac и 1040-герцевую модель для геймеров</a></h3>
+        </article>
+        <article class="news">
+          <time datetime="2026-01-06">6 января 2026</time>
+          <h3><a data-link="news-nxtpaper-70-pro">Смартфон TCL NXTPAPER 70 Pro получил «бумажный» экран и защиту IP68</a></h3>
+        </article>
+      </div>
+      <div class="container publish-action">
+        <a class="pill publish-link" data-link="4pda" aria-disabled="true">
+          Все материалы на 4PDA
+          <img src="assets/external.svg" alt="" width="28" height="28">
+        </a>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
