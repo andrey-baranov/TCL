@@ -295,7 +295,6 @@ button {
 }
 
 .social h2 {
-  max-width: 261px;
   font-size: var(--social-title-size);
 }
 
@@ -351,10 +350,6 @@ button {
 
 .section-head h2 {
   min-width: 0;
-}
-
-.products .section-head h2 {
-  max-width: 280px;
 }
 
 .rail-controls {
@@ -609,6 +604,12 @@ button {
   }
 }
 
+@media (width < 420px) {
+  .about h1, .social h2, .section-head h2 {
+    width: 100%;
+  }
+}
+
 @media (min-width: 420px) {
   :root {
     --heading-size: 40px;
@@ -674,10 +675,6 @@ button {
 
   .about-intro {
     grid-column: 1 / -1;
-  }
-
-  .social h2, .products .section-head h2 {
-    max-width: none;
   }
 
   .social-links {
