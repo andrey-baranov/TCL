@@ -608,6 +608,10 @@ button {
   .about h1, .social h2, .section-head h2 {
     width: 100%;
   }
+
+  .product:not([data-expanded]) .details-toggle {
+    padding-top: 8px;
+  }
 }
 
 @media (min-width: 420px) {
