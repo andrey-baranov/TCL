@@ -53,8 +53,8 @@
   --about-column-gap: 0px;
   --about-lead-gap: 10px;
   --about-slogan-gap: 14px;
-  --about-copy-limit: 300px;
-  --about-lead-limit: 300px;
+  --about-copy-limit: 100%;
+  --about-lead-limit: 100%;
   --about-social-gap: 30px;
   --social-top: 20px;
   --social-row-gap: 13px;
@@ -317,6 +317,7 @@ button {
 
 .social-link {
   justify-content: flex-start;
+  width: min(300px, 100%);
   min-height: var(--social-pill-height);
   padding-inline: 10px;
   border: 1px solid var(--rule);
